@@ -1,3 +1,5 @@
+
+
 # SData.js
 ![Minified size](https://img.shields.io/github/size/artmakarov/simple-data-storage/dist/sdata.min.js.svg)
 [![npm downloads](https://img.shields.io/npm/dw/simple-data-storage.svg)](https://npm-stat.com/charts.html?package=simple-data-storage&from=2020-03-19)
@@ -34,7 +36,7 @@ If only a `key` is passed, the value for this key is returned.
 
 #### SData.init(data: _object_)
 
-Initializes the storage from the passed `data` in JSON format.
+Initializes the storage with the passed `data` object.
 
 #### SData.has(key: _any_)
 
@@ -116,4 +118,3 @@ Feel free to check [issues page](https://github.com/artmakarov/simple-data-stora
 ## License
 
 This project is [MIT](https://github.com/artmakarov/simple-data-storage/blob/master/LICENSE) licensed.
-
